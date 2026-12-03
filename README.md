@@ -123,3 +123,15 @@ Essas medidas permitem analisar pedidos e entregas independentemente, utilizando
 ## 📄 Licença
 
 Este projeto é de uso educacional e de portfólio.
+
+
+## Additional Project: Production Analytics Dashboard
+
+A Power BI project focused on manufacturing and production performance analysis. The project explores production orders, operators, products, operational occurrences, processing time, approved quantities, and rejected quantities.
+
+- **Project documentation:** [Production Analytics Dashboard](projects/production-analytics/README.md)
+- **Tools:** Power BI, Excel
+- **Dataset:** 31,616 production records covering January 2021 to January 2022
+- **Focus:** production monitoring, operational efficiency, quality indicators, and rejection analysis
+
+The original workbook contains operator names. To avoid publishing identifiable raw records, source data files are not included in this public repository. The Power BI project file is also kept out until its embedded data has been reviewed and sanitised for public sharing.
